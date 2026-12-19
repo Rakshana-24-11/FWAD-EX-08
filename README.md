@@ -1,38 +1,22 @@
-EX-08 Student Slot Schedule using Bootstrap
+# EX-08: Bootstrap Student Timetable
 
-AIM:
+## AIM
+Build a responsive student timetable webpage using Bootstrap.
 
-Design a responsive, visually appealing student slot Timetable/Schedule using Bootstrap.
+## DESIGN STEPS
+* **Step 1:** Fork and clone the repository.
+* **Step 2:** Set up the project workspace.
+* **Step 3:** Link the Bootstrap 5.3.3 CDN inside the `<head>` tag.
+* **Step 4:** Build the responsive schedule and course tables using Bootstrap classes (`table`, `table-bordered`, `table-striped`, `table-hover`).
+* **Step 5:** Add a Bootstrap navigation bar and footer credited to **Rakshana Priya P A (BE CSE)**.
+* **Step 6:** Preview the webpage locally and push the files to GitHub.
 
-DESIGN STEPS:
+## PROGRAM
+Implemented `index.html` using Bootstrap 5.3.3 CDN without custom CSS, featuring a top navigation bar, responsive slot timetable grid, course summary table, and footer for **Rakshana Priya P A**.
 
-Step 1:
-Clone the repository from GitHub.
+## OUTPUT
+<img width="1344" height="756" alt="image_4ce6641d" src="https://github.com/user-attachments/assets/39f125b0-8a7e-4550-b3fb-e3da7af34066" />
 
-Step 2:
-Create a Django project.
 
-Step 3:
-Create a New App under the Django project.
-
-Step 4:
-Add the Bootstrap CDN link inside the <head> section.
-
-Step 5:
-Insert a table element with Bootstrap table classes.
-
-Step 6:
-Construct the complete table.
-
-Step 7:
-Add a header/footer displaying copyright information.
-
-Step 8:
-Publish the website on localhost.
-
-PROGRAM :
-
-OUTPUT:
-
-RESULT:
-A responsive, visually appealing student slot Timetable/Schedule web page using Bootstrap was designed successfully.
+## RESULT
+The responsive student timetable webpage using Bootstrap was built and executed successfully.
